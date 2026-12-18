@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rakshita S Patil | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#f2e6ff,#fceafa);
+    color: #29243a;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* MAIN CARD */
+
+.card {
+    background: rgba(255,255,255,0.45);
+    border-radius: 25px;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid #ebd4f3;
+    border-top: 7px solid #ad27bd;
+    box-shadow: 0 10px 30px #00000010;
+}
+
+/* PROFILE */
+
+.tag {
+    display: inline-block;
+    background: white;
+    color: #9638ba;
+    padding: 8px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 165px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    outline: 4px solid #a83ac0;
+    margin: 15px auto 25px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #252139;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #51485f;
+}
+
+.location {
+    font-size: 15px;
+    color: #51485f;
+}
+
+.line {
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(90deg,#8639dc,#df268a);
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* BIODATA */
+
+.bio-heading {
+    color: #9638ba;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.detail-box {
+    background: white;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.detail-box h3 {
+    color: #c02b83;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.detail-box p {
+    font-size: 15px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(90deg,#8539d4,#d52c91);
+    color: white;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* RESUME SCREEN */
+
+#resumePage {
+    display: none;
+}
+
+.resume-heading {
+    color: #9638ba;
+    margin-bottom: 15px;
+}
+
+.resume-frame {
+    width: 100%;
+    height: 750px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    margin-top: 20px;
+}
+
+.back-btn {
+    background: #29243a;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #62536e;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .resume-frame {
+        height: 550px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- FIRST PAGE: PROFILE AND BIODATA -->
+
+<div id="homePage">
+
+<div class="card">
+
+    <div class="tag">MY PORTFOLIO</div>
+
+    <br>
+
+    <!-- YOUR PHOTO -->
+
+    <img src="./photo.jpg"
+         alt="Rakshita S Patil"
+         class="profile-img">
+
+    <!-- NAME -->
+
+    <h1>RAKSHITA S PATIL</h1>
+
+    <p class="subtitle">
+        Computer Science and Engineering Student
+    </p>
+
+    <p class="location">
+        Belagavi, Karnataka
+    </p>
+
+    <div class="line"></div>
+
+    <!-- BIODATA -->
+
+    <h2 class="bio-heading">MY BIODATA</h2>
+
+    <div class="details">
+
+        <div class="detail-box">
+            <h3>NAME</h3>
+            <p>Rakshita S Patil</p>
+        </div>
+
+        <div class="detail-box">
+            <h3>DATE OF BIRTH</h3>
+            <p>13 May 2006</p>
+        </div>
+
+        <div class="detail-box">
+            <h3>EMAIL</h3>
+            <p>rakshitap267@gmail.com</p>
+        </div>
+
+        <div class="detail-box">
+            <h3>LANGUAGES</h3>
+            <p>Kannada, English</p>
+        </div>
+
+        <div class="detail-box" style="grid-column:1/-1;">
+            <h3>ADDRESS</h3>
+            <p>varchagal,tq:mudhol,dis:Bagalkot, Karnataka</p>
+        </div>
+
+    </div>
+
+    <!-- VIEW RESUME BUTTON -->
+
+    <button class="btn" onclick="showResume()">
+        VIEW RESUME →
+    </button>
+
+</div>
+</div>
+
+
+<!-- SECOND PAGE: RESUME -->
+
+<div id="resumePage">
+
+<div class="card">
+
+    <div class="tag">MY RESUME</div>
+
+    <h1>RAKSHITA S PATIL</h1>
+
+    <p class="subtitle">
+        B.E. Computer Science & Engineering • Belagavi, Karnataka
+    </p>
+
+    <p class="location">
+        Belagavi, Karnataka
+    </p>
+
+    <div class="line"></div>
+
+    <!-- DISPLAY RESUME PDF -->
+
+    <h2 class="resume-heading">PROFESSIONAL RESUME</h2>
+
+    <iframe
+        src="./resume.pdf"
+        class="resume-frame"
+        title="Rakshita Resume">
+    </iframe>
+
+    <!-- DOWNLOAD RESUME -->
+
+    <a href="./resume.pdf"
+       download="Rakshita_S_Patil_Resume.pdf"
+       class="btn">
+        DOWNLOAD RESUME ↓
+    </a>
+
+    <br>
+
+    <!-- BACK BUTTON -->
+
+    <button class="btn back-btn"
+            onclick="showHome()">
+        ← BACK TO BIODATA
+    </button>
+
+</div>
+</div>
+
+</div>
+
+<footer>
+    © 2026 Rakshita S Patil | Personal Portfolio
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function showResume() {
+
+    document.getElementById("homePage").style.display = "none";
+
+    document.getElementById("resumePage").style.display = "block";
+
+    window.scrollTo(0,0);
+}
+
+function showHome() {
+
+    document.getElementById("resumePage").style.display = "none";
+
+    document.getElementById("homePage").style.display = "block";
+
+    window.scrollTo(0,0);
+}
+
+</script>
+
+</body>
+</html>
